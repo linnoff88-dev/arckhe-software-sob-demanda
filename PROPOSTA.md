@@ -283,7 +283,7 @@ Resultado esperado: a pessoa deixa de perguntar *"Qual IA devo aprender?"* e pas
 ## 12. Estrutura sugerida deste repo
 
 ```
-software-sob-demanda/
+arckhe-software-sob-demanda/
 ├── README.md              ← entrada
 ├── PROPOSTA.md            ← este documento
 ├── prompts/               ← biblioteca de prompts (5 mestres + derivados)
