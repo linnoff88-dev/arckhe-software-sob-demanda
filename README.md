@@ -1,4 +1,4 @@
-[![arckhe-software-sob-demanda — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-software-sob-demanda/)
+[![arckhe-software-sob-demanda — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-software-sob-demanda/guia/)
 
 # GESTOR DE AGENTES
 ### Software sob demanda com IA
